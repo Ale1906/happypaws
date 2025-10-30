@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #f9aad4;
+  color: #060606;
+}
+
+/* Encabezado */
+header {
+  background-color: #ff00d9;
+  color: rgb(13, 13, 13);
+  padding: 1em 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  color: rgb(13, 13, 13);
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+  transition: opacity 0.3s;
+}
+
+nav a:hover {
+  opacity: 0.8;
+}
+
+/* Portada con huellitas */
+.hero {
+  background: url('img/portada.jpeg') center/cover no-repeat;
+  color: #ff00d9;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(255, 255, 255, 0.6);
+}
+
+.hero-texto {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+}
+
+.hero-texto h2 {
+  font-size: 2.2em;
+  margin-bottom: 10px;
+  color: #ff00d9;
+}
+
+.boton {
+  background-color: #ff00d9;
+  color: rgb(249, 244, 244);
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 15px;
+  transition: transform 0.3s;
+}
+
+.boton:hover {
+  transform: scale(1.05);
+}
+
+/* Sección de perritos */
+.contenedor {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 12px;
+  width: 260px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 400px;         /* 🔸 mismo tamaño para todas */
+  object-fit: cover;     /* 🔸 recorta las imágenes sin deformarlas */
+  border-radius: 20px;
+}
+
+.adoptar {
+  background-color: #ff00d9;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 15px;
+  font-weight: bold;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.adoptar:hover {
+  background-color: #ff00d9;
+}
+
+/* Contacto */
+.contacto {
+  background-color: #ffe8d2;
+  padding: 30px;
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  background-color: #ff00d9;
+  color: rgb(13, 13, 13);
+  text-align: center;
+  padding: 10px;
+}
+/* ----- POPUP MODERNO ----- */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  animation: aparecer 0.3s ease;
+}
+
+.popup-content {
+  background-color: #fffaf5;
+  padding: 25px 35px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  text-align: center;
+  font-size: 1.1em;
+  color: #333;
+}
+
+.popup-content strong {
+  color: #ff7b00;
+}
+
+.popup-content button {
+  margin-top: 15px;
+  background-color: #ff9f43;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.popup-content button:hover {
+  background-color: #ff7b00;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+

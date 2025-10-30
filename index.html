@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HappyPaws - Adopción de Perritos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🐾 HappyPaws</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#perritos">Nuestros Perritos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <div class="hero-texto">
+      <h2>Adoptá, cambiá una vida 💕</h2>
+      <p>Cada patita cuenta. Conocé a nuestros perritos que buscan hogar y amor.</p>
+      <a href="#perritos" class="boton">Ver Perritos</a>
+    </div>
+  </section>
+
+  <section id="perritos" class="contenedor">
+    <h2>Nuestros Perritos en Adopción</h2>
+    <p>Todos fueron rescatados y esperan una familia que los ame.</p>
+
+    <div class="grid">
+      <div class="card">
+        <img src="img/perrito1-maia.jpeg" alt="Maia">
+        <h3>Maia</h3>
+        <p>Maia fue rescatada de la calle, tiene 13 años y es muy dulce. Le encanta tomar sol ☀️ y que le hagan mimitos 💖.</p>
+        <button class="adoptar">🐶 Adoptar</button>
+      </div>
+
+      <div class="card">
+        <img src="img/perrito2-leon.jpeg" alt="Leon">
+        <h3>Leon</h3>
+        <p>Leon es un perrito de 12 años. Ama jugar con pelotas y recibir mimos todo el día 🐾.</p>
+        <button class="adoptar">🐶 Adoptar</button>
+      </div>
+
+      <div class="card">
+        <img src="img/perrito3-umma.jpeg" alt="Umma">
+        <h3>Umma</h3>
+        <p>Umma tiene 10 años, es súper cariñosa y juguetona. Se lleva bien con todos 💖.</p>
+        <button class="adoptar">🐶 Adoptar</button>
+      </div>
+
+      <div class="card">
+        <img src="img/perrito4-max.jpeg" alt="Max">
+        <h3>Max</h3>
+        <p>Max es joven y muy activo. Ideal para alguien que disfrute salir a caminar o correr 🐾.</p>
+        <button class="adoptar">🐶 Adoptar</button>
+      </div>
+
+      <div class="card">
+        <img src="img/perrito5-sofia.jpeg" alt="Sofia">
+        <h3>Sofia</h3>
+        <p>Sofia fue encontrada en la calle sin un ojito. Es sociable, protectora y busca una familia amorosa 💖.</p>
+        <button class="adoptar">🐶 Adoptar</button>
+      </div>
+
+      <div class="card">
+        <img src="img/perrito6-tomy.jpeg" alt="Tomy">
+        <h3>Tomy</h3>
+        <p>Tomy es un perrito adulto tranquilo. Ideal para personas mayores. Adora las siestas al sol 🐾.</p>
+        <button class="adoptar">🐶 Adoptar</button>
+      </div>
+
+      <div class="card">
+        <img src="img/perrito7-tobias.jpeg" alt="Tobias">
+        <h3>Tobias</h3>
+        <p>Tobias tambien fue rescatado. Es obediente, alegre y muy compañero. Listo para ser adoptado 💛.</p>
+        <button class="adoptar">🐶 Adoptar</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="contacto">
+    <h2>Contacto</h2>
+    <p>Si querés adoptar o colaborar, escribinos a:</p>
+    <a href="mailto:happypaws@gmail.com" class="boton">happypaws@gmail.com</a>
+  </section>
+
+  <footer>
+    <p>© 2025 HappyPaws - Proyecto de adopción responsable</p>
+  </footer>
+  <script>
+  document.querySelectorAll('.adoptar').forEach(boton => {
+    boton.addEventListener('click', () => {
+      const nombre = boton.parentElement.querySelector('h3').innerText;
+      
+      // Crear el contenedor del popup
+      const popup = document.createElement('div');
+      popup.classList.add('popup');
+      popup.innerHTML = `
+        <div class="popup-content">
+          <p>💖 ¡Gracias por querer adoptar a <strong>${nombre}</strong>! 💖</p>
+          <p>Nos contactaremos pronto 🐾</p>
+          <button id="cerrar-popup">Cerrar</button>
+        </div>
+      `;
+      
+      document.body.appendChild(popup);
+
+      // Cerrar el popup al hacer clic en el botón
+      document.getElementById('cerrar-popup').addEventListener('click', () => {
+        popup.remove();
+      });
+    });
+  });
+</script>
+
+
+</body>
+</html>
